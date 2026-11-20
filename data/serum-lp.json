@@ -8,24 +8,24 @@
   "workRole": "デザイン",
   "workSkill": "Figma・ChatGPT（画像生成）",
   "workPurpose": "1か月お試し商品の購入、ブランドイメージの周知",
-  "workTarget": "",
+  "workTarget": "美容液を探している20〜40代女性",
   "workAppealSection": [
     {
-      "workAppealHeading": "ブランドに合わせたLP設計",
-      "workAppealText": "商品のブランドコンセプトやターゲットの悩みを踏まえ、購入につながるLP構成・コピー・ビジュアルまで一貫して設計しました。"
+      "workAppealHeading": "自主制作の制作背景",
+      "workAppealText": "学習したデザインとFigmaの知識をアウトプットするために取り組みました。実務を想定して実際にクラウドソーシングサイトを調べ、需要が高いと感じた美容系のLPを題材に選びました。\nAIを活用し、いくつか候補を上げてもらい、まだ取り組んだことのなかったスキンケア系の中で美容液を選びました。選定理由は普段のスキンケアの中で個人的には比較的お試しのハードルが低めだと感じたためLPとの相性が良いのではないかと思いました。"
     }
   ],
   "workDesignSection": [
     {
-      "workDesignHeading": "柔らかく上品な世界観",
-      "workDesignText": "女性向けの柔らかく上品な世界観を表現するため、AIで写真や素材を作成し、色や雰囲気の統一感を意識しました。",
+      "workDesignHeading": "LUEMAという商品名から考えた世界観",
+      "workDesignText": "",
       "workDesignImg": ""
     }
   ],
   "workSkillSection": [
     {
-      "workSkillHeading": "Figma・ChatGPT",
-      "workSkillText": "Figmaでデザインを作成し、画像素材の制作にChatGPTを活用しました。"
+      "workSkillHeading": "ChatGPT（画像生成）",
+      "workSkillText": ""
     }
   ],
   "workPcImg": "../img/works/serum-lp/top-pc.png",
