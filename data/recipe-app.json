@@ -19,12 +19,7 @@
       "workAppealHeading": "制作過程",
       "workAppealText": "アプリ開発にあたり、企画・要件定義・設計・開発という工程を意識して進めています。\n企画段階では、リーンキャンバスを活用して、これまで漠然と考えていたアプリの構想や解決したい課題を整理しました。その内容をもとに要件定義書の作成に取り組みましたが、必要な機能や仕様を具体化することの難しさを実感しました。そこで、開発範囲を段階的に分け、まずはフェーズ1としてフロントエンド部分の実装を目標に設定し、実現に必要な要件を洗い出しました。設計段階では、基本設計として画面遷移図を作成し、詳細設計としてデザインカンプや画面仕様書を作成しました。\n現在はデザインカンプを中間成果物として、Reactの学習を進めています。学習した内容を活かし、2026年12月頃から実装に取り組む予定です。",
       "workAppealImg": ""
-    },{
-      "workAppealHeading": "参考資料",
-      "workAppealText": "【要件定義書】\nhttps://docs.google.com/document/d/1FyOCpu5NBjTCLGhGM5X-1k0UqOYtrMov/edit\n【画面仕様書】\nhttps://docs.google.com/spreadsheets/d/1a1KrAcz3sITOy8_gZF4gRuVGryJqCNQo8y9H4-5xXuk/edit?gid=0#gid=0",
-      "workAppealImg": ""
     }
-    
   ],
   "workDesignSection": [
     {
@@ -36,7 +31,7 @@
   "workSkillSection": [
     {
       "workSkillHeading": "Figma",
-      "workSkillText": "利用シーンを考慮し、モバイルファーストの方針でスマートフォン版のデザインカンプから制作しました。Figmaのプロトタイプ機能を活用し、画面遷移時の表示や実際のスマートフォンでの操作感を確認しながら、画面設計やデザインの調整を行いました。\n【SP版プロトタイプ】\nhttps://www.figma.com/proto/RGzHN2k6q5UGd7QUgAaKqj/%E3%81%86%E3%81%A1%E3%81%AE%E3%83%AC%E3%82%B7%E3%83%94?node-id=398-12002&viewport=-4674%2C2257%2C0.24&t=7ssYs87PSDnUfiQj-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=398%3A12363&show-proto-sidebar=1&page-id=398%3A11402"
+      "workSkillText": "これまでに習得したスタイル、オートレイアウト、コンポーネント機能に加え、バリアントやバリアブルも積極的に活用しました。制作を重ねる中でFigmaの機能への理解を深め、より効果的に活用できるようになりました。\nまた、初めてモバイルファーストの方針を取り入れ、スマートフォン版のデザインカンプから制作しました。プロトタイプ機能を活用し、実際にスマートフォン上で画面を操作しながらデザインを調整しました。特に、画面遷移直後の印象や操作感を重視し、普段利用しているアプリと比較しながら、ユーザー体験の観点で違和感がないかを確認するよう意識しました。"
     },
     {
       "workSkillHeading": "React",

@@ -181,6 +181,11 @@ async function init() {
 
   // 4-3.work.jsで定義したinitFullviewTabs()関数を実行
   initFullviewTabs();
+
+  // ================5.個別のJSファイルの読み込み===============
+  if (workName === "recipe-app") {
+    initRecipeApp();
+  }
 };
 
 init();

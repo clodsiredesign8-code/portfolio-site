@@ -22,14 +22,20 @@
   <link rel="stylesheet" href="../css/common.css">
   <!-- 作品ページの共通CSS -->
   <link rel="stylesheet" href="../css/templates/work-template.css">
-
+  <!-- レシピアプリページ専用のCSS -->
+  <link rel="stylesheet" href="../css/works/recipe-app.css">
 </head>
+
 <body>
 
   <div id="work-body"></div>
 
   <!-- JSファイルの読み込み -->
+   <!-- 共通の動きの関数を定義したJSファイル -->
   <script src="../js/work.js"></script>
+  <!-- レシピアプリ専用の関数を定義したJSファイル -->
+  <script src="../js/works/recipe-app.js"></script>
+  <!-- テンプレート関連の関数と上記2つの関数を実行するJSファイル（関数の実行はすべてここに書くことでfetchがあっても順番がおかしくならない） -->
   <script src="../js/templates/work-template.js"></script>
 
 </body>
