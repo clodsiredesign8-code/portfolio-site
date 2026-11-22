@@ -1,6 +1,6 @@
 {
   "workTitle": "夏旅セールのバナー",
-  "workOnePhrase": "架空の夏旅行キャンペーンを想定したフィード広告をFigmaで制作。",
+  "workOnePhrase": "架空の夏旅行キャンペーンを想定し、SNSのフィード広告用バナーをFigmaで制作しました。",
   "workLink": "",
   "workOverviewImg":"../img/works/travel-banner/thumbnail.png",
   "workCategory" : "自主制作",
@@ -11,25 +11,25 @@
   "workTarget": "20~40代、非日常を求めて南国への旅行や夏旅を考えている人",
   "workAppealSection":[
     {
-      "workAppealHeading": "1.学びを活かすための自主制作",
-      "workAppealText": "スクール入学後に学んだことをすぐに実践するために、早い段階で自主制作に取り組みました。"
+      "workAppealHeading": "学習内容を活かした実践的な制作",
+      "workAppealText": "スクールへの入学後、学んだことを実践する機会を早く設けたいと考え、自主制作に取り組みました。\nクラウドソーシングサイトで募集されているデザイン案件を調査したところ、旅行・カフェ・美容などのテーマが多く需要があることを知りました。\nその中でも、自分自身が興味を持っている「旅行」をテーマに選び、学習したデザインの知識を活かして制作しました。"
     },
     {
-      "workAppealHeading": "2.テーマ選び",
-      "workAppealText": "実践の場としてクラウドワークスでの案件応募に挑戦してみようと思い、調査した結果「旅行」「カフェ」「美容」など多く求められるテーマがあることに気付き、その中で自分も好きな「旅行」を表現することに決めました。"
+      "workAppealHeading": "",
+      "workAppealText": ""
     }
   ],
   "workDesignSection":[
     {
-      "workDesignHeading": "複数デザインの作成",
-      "workDesignText": "いくつかのレイアウトやアイデアを形にしながら色々なデザインを考えました。",
+      "workDesignHeading": "デザインのブラッシュアップ",
+      "workDesignText": "制作したバナーをスクール主催のバナー検討会に応募し、現役デザイナーの方からフィードバックをいただきました。色のコントラストや情報の優先順位など、初回の制作では十分に意識できていなかった点に気づき、デザインを客観的に見直す機会となりました。（右の画像は修正前のものです。）\nまた、第三者に見てもらうことで、自分の中では意図のあるデザインでも、相手に伝わらなければ意味がないと実感しました。それ以来、単に自分のイメージを表現するだけでなく、「相手に伝えるためには、どのように表現すればよいか」という視点を意識するようになりました。",
       "workDesignImg":"../img/works/travel-banner/sub-banner.png"
     }
   ],
   "workSkillSection":[
     {
       "workSkillHeading": "Figma・Canva",
-      "workSkillText": "Figmaの基本的な使い方をカリキュラムに沿って学習し、Canvaは自己学習で取り組みました。"
+      "workSkillText": "Figmaはスクールのカリキュラムに沿って基本操作やデザイン制作の方法を学習し、Canvaは自主学習を通じて操作方法を習得しました。これらのツールを活用してバナー制作に取り組みました。"
     }
   ],
   "workPcImg": "",

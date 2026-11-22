@@ -4,15 +4,15 @@
   "workLink": "https://clodsiredesign8-code.github.io/social-tech/",
   "workOverviewImg": "../img/works/corporate-site/thumbnail.png",
   "workCategory": "学習課題",
-  "workPeriod": "2026年8月",
+  "workPeriod": "2026年8月・10日間",
   "workRole": "コーディング",
   "workSkill": "HTML/CSS",
-  "workPurpose": "",
-  "workTarget": "",
+  "workPurpose": "企業紹介、サービスの認知拡大、お問い合わせ数の増加",
+  "workTarget": "プログラミング学習に興味がある人、IT教育の導入を検討している企業の担当者",
   "workAppealSection": [
     {
-      "workAppealHeading": "HTML/CSSによる実装",
-      "workAppealText": "カリキュラムに沿って各セクションの構造を理解しながら、HTMLでのマークアップとCSSでのレイアウト・スタイリングを実装しました。Webページの基本構造とHTML・CSSそれぞれの役割について理解を深めました。"
+      "workAppealHeading": "HTML/CSSによるWebページの実装",
+      "workAppealText": "カリキュラムに沿って、各セクションの構造や役割を理解しながらHTMLでマークアップし、CSSでレイアウトやスタイリングを行いました。見本のデザインを再現するだけでなく、Webページの基本構造やHTML・CSSそれぞれの役割を理解し、実際のコードに落とし込むことを意識して取り組みました。"
     }
   ],
   "workDesignSection": [
@@ -24,8 +24,8 @@
   ],
   "workSkillSection": [
     {
-      "workSkillHeading": "HTML/CSS",
-      "workSkillText": "HTMLによるマークアップとCSSによるレイアウト・スタイリングを実装しました。"
+      "workSkillHeading": "HTML/CSS・開発環境",
+      "workSkillText": "ローカル開発環境を構築し、Visual Studio Codeを使用してコーディングを行いました。\nまた、GitHubの基本的な操作を学び、制作した課題をGitHubで管理・提出しました。完成したWebサイトはGitHub Pagesを利用して公開し、ローカル環境での開発からインターネット上への公開まで、一連の流れを経験しました。"
     }
   ],
   "workPcImg": "../img/works/corporate-site/top-pc.png",

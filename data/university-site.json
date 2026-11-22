@@ -1,18 +1,18 @@
 {
   "workTitle": "大学サイト",
-  "workOnePhrase": "PHPの学習課題として、HTML/CSSで作成された大学サイトをWordPressのオリジナルテーマとして実装しました。",
+  "workOnePhrase": "PHPの学習課題として、HTML/CSSで作成された大学サイトのWordPressオリジナルテーマ化を実装しました。",
   "workLink": "https://maiworks01.xsrv.jp/samurai-university/",
   "workOverviewImg": "../img/works/university-site/thumbnail.png",
   "workCategory": "学習課題",
-  "workPeriod": "2026年9月",
+  "workPeriod": "2026年9月・12日間",
   "workRole": "PHPを使用したWordPressのオリジナルテーマ化",
   "workSkill": "PHP・WordPress",
-  "workPurpose": "",
-  "workTarget": "",
+  "workPurpose": "大学の認知度向上、教育理念・学部情報の発信",
+  "workTarget": "大学進学を検討している受験生、教育内容や特色を知りたい保護者",
   "workAppealSection": [
     {
-      "workAppealHeading": "静的ページをWordPressテーマ化",
-      "workAppealText": "既存のHTML/CSSをもとに、PHPを使用してWordPressのオリジナルテーマ化に取り組みました。"
+      "workAppealHeading": "サーバーサイド言語への挑戦",
+      "workAppealText": "PHPの基礎を学んだ後、既存のHTML/CSSをもとに、WordPressのオリジナルテーマ化に取り組みました。PHPを通してWordPressによるWebサイトの仕組みを学び、ページの内容を動的に表示する実装を経験しました。\nそれまでの学習と比べて理解が難しい部分もありましたが、新しいプログラミングの概念に触れることで、Webサイトの仕組みに対する理解が広がっていく面白さを感じました。この経験を通してエンジニアへの志望度がさらに高まり、カリキュラム修了後にバックエンドの学習にも取り組みたいと思うようになりました。"
     }
   ],
   "workDesignSection": [
@@ -25,7 +25,7 @@
   "workSkillSection": [
     {
       "workSkillHeading": "PHP・WordPress",
-      "workSkillText": "テンプレート階層や投稿・固定ページの表示の仕組みを学び、WebページをWordPressで管理・更新できるようにする方法について理解を深めました。"
+      "workSkillText": "WordPressのテンプレート階層や、投稿・固定ページの表示の仕組みを学び、Webサイトのコンテンツを管理・更新できるようにする方法について理解を深めました。\nまた、サーバーサイドでデータを扱い、ページに応じてコンテンツを動的に表示する仕組みを学んだことで、その後のポートフォリオサイト制作におけるJavaScriptを使ったテンプレート化の仕組みも、スムーズに理解することができました。"
     }
   ],
   "workPcImg": "../img/works/university-site/top-pc.png",

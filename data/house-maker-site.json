@@ -1,6 +1,6 @@
 {
-  "workTitle": "ハウスメーカーサイト",
-  "workOnePhrase": "子供を想う夫婦が「マイホーム相談をしてみよう！」と思えるようなサイトのデザインカンプを制作しました。",
+  "workTitle": "住宅メーカーサイト",
+  "workOnePhrase": "Figmaの実践課題（模擬案件）として、架空の住宅メーカーサイトのデザインカンプを制作しました。",
   "workLink": "https://www.figma.com/proto/rlEVkAypBKA0ObZoxtx0Y8/%E6%A8%A1%E6%93%AC%E6%A1%88%E4%BB%B6%EF%BC%88Figma%E8%AA%B2%E9%A1%8C%EF%BC%89SAMURAI%E3%83%9B%E3%83%BC%E3%83%A0%E6%A7%98HP?node-id=8230-6743&p=f&viewport=35%2C117%2C0.05&t=QiqVOwTZmITjy1d3-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=8230%3A6743&page-id=8230%3A6634",
   "workOverviewImg": "../img/works/house-maker-site/thumbnail.png",
   "workCategory": "模擬案件",
@@ -8,30 +8,35 @@
   "workRole": "デザイン",
   "workSkill": "Figma",
   "workPurpose": "Webを通した新規顧客の獲得、お問い合わせ数の増加、自社製品の認知度と信頼度向上",
-  "workTarget": "子供がおりマイホームに興味を持っている共働きの30〜50代夫婦。SNSで情報収集し、土日に住宅相談会へ行くことを検討している方。",
+  "workTarget": "子どものいる共働きの30〜50代夫婦。マイホームに興味があり、SNSなどで情報収集しながら、土日の住宅相談会への参加を検討している方。",
   "workAppealSection": [
     {
-      "workAppealHeading": "ユーザー理解と情報設計",
-      "workAppealText": "子供のいる夫婦を想定し、ユーザー像や利用場面を考えながらサイトの内容を設計しました。",
-      "workAppealImg": "../img/works/house-maker-site/appeal-1.png"
+      "workAppealHeading": "作業療法士の経験を活かしたユーザー理解",
+      "workAppealText": "UI/UXの学習で知ったペルソナ設計を参考に、基本情報だけでなく、経済状況や趣味、生活リズム、価値観なども調査・想定し、具体的なユーザー像を設定しました。さらに、ハウスメーカーのサイトに何を期待し、どのような不安を感じるのかを考え、サイト設計やコピーライティングに反映しました。作業療法で対象者の生活背景や価値観を捉えてきた経験は、ユーザー理解にも活かせると感じています。相手の立場に立ち、生活や思考、感情を想像して、根拠のあるデザインを作れるようになりたいと思っています。",
+      "workAppealImg": ""
     },
     {
-      "workAppealHeading": "施工実績の絞り込み機能",
-      "workAppealText": "サイトの目的を踏まえ、ユーザーが希望に近い施工実績を探しやすいよう絞り込み機能を設計しました。",
+      "workAppealHeading": "お問い合わせにつなげる機能の提案",
+      "workAppealText": "サイトの目的であるお問い合わせにつながるユーザー行動を考え、「理想に近い施工実績を見つけられれば、相談してみたいと思うのではないか」と想定しました。そこで、施工実績一覧ページに、希望に合う物件を絞り込めるモーダルをFigmaのプロトタイプで作成しました。見た目だけでなく、ユーザーの行動やサイトの目的から必要な機能を考えることを意識しています。",
       "workAppealImg": "../img/works/house-maker-site/appeal-2.png"
     }
   ],
   "workDesignSection": [
     {
-      "workDesignHeading": "色・フォント・レイアウト",
-      "workDesignText": "色やフォント、余白にルールを設け、見やすさと統一感を意識してデザインしました。",
+      "workDesignHeading": "カラーガイドラインの作成",
+      "workDesignText": "依頼内容にあった「青系または緑系」「シンプルで落ち着いた色調」をもとに、木材などの自然素材を連想できる緑をメインカラーに選びました。子どものいる家族にも親しみやすいよう、落ち着きのあるパステル調の柔らかい色合いにしています。モックアップでロゴやメインビジュアルとのバランスを確認しながら色味を調整し、アクセントカラーも文字との視認性やメインカラーとの相性を考慮して決定しました。",
       "workDesignImg": "../img/works/house-maker-site/design-1.png"
+    },
+    {
+      "workDesignHeading": "レイアウト",
+      "workDesignText": "「洗練されたクリーンな雰囲気」を表現するため、余白や要素間の間隔に統一感を持たせました。ワイヤーフレームの段階で情報を整理し、全体のバランスを確認しながら見出し下のラインなどの装飾を加えています。また、施工実績一覧ページでは、ページの縦幅を抑えながら写真を大きく見せられるようカルーセルを採用しました。ユーザーが多くの実績を見やすく、比較しやすいレイアウトを意識しました。",
+      "workDesignImg": "../img/works/house-maker-site/design-3.png"
     }
   ],
   "workSkillSection": [
     {
       "workSkillHeading": "Figma",
-      "workSkillText": "トップ、実績一覧、実績詳細、お問い合わせ完了の4ページのデザインカンプとプロトタイプを作成しました。"
+      "workSkillText": "スクール入学後、約1か月かけて学んだデザインの知識やFigmaの技術を活かし、その集大成として制作しました。\n競合調査・アイデア出しから、ワイヤーフレーム、スタイルガイドライン、モックアップ、プロトタイプまで、Figmaを使った一連の制作工程を経験し、自分なりの制作手順として定着させました。\nまた、ワイヤーフレームは情報設計、モックアップはデザインの具体化と調整、プロトタイプは各デバイスでの操作感や導線の確認というように、それぞれの工程の役割や「なぜその工程が必要なのか」についても理解を深めました。画面幅に応じてレイアウトや要素の配置を調整し、レスポンシブデザインにも対応しました。"
     }
   ],
   "workPcImg": "../img/works/house-maker-site/top-pc.png",

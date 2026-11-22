@@ -5,28 +5,42 @@
   "workOverviewImg": "../img/works/recipe-app/thumbnail.png",
   "workCategory": "自主制作",
   "workPeriod": "2026年10月〜制作中",
-  "workRole": "企画・設計・デザイン",
+  "workRole": "企画・要件定義・設計・デザイン",
   "workSkill": "Figma・React",
   "workPurpose": "家庭の味や調理の工夫を世代を超えて共有・継承し、料理を通じた家族間のコミュニケーションを促進すること",
-  "workTarget": "家庭内で料理を担当する人とその家族や親",
+  "workTarget": "日常的に料理を担当する人と、その家族や親世代",
   "workAppealSection": [
     {
-      "workAppealHeading": "企画・要件定義・設計から進行",
-      "workAppealText": "リーンキャンバスで企画を整理し、要件定義書を作成しました。ユースケース図・画面遷移図・デザインカンプを作り、段階的な開発を進めています。",
+      "workAppealHeading": "制作背景",
+      "workAppealText": "このアプリは、私がWebデザイナーやエンジニアを目指すきっかけとなった作品です。\nまとまった時間ができた時期に、エンジニアである夫から、自主学習を兼ねた二人の趣味活動として、家庭内の課題を解決するアプリを一緒に作らないかと提案されたことが始まりでした。ものづくりや創作活動が好きだったこともあり、UI/UXという考え方に触れ、Figmaを使って自分のイメージを形にしていく体験に大きな魅力を感じました。\nスクールでWebデザインやプログラミングの基礎を学んだ現在、改めてこのアプリの開発に挑戦しています。",
+      "workAppealImg": ""
+    },
+    {
+      "workAppealHeading": "制作過程",
+      "workAppealText": "アプリ開発にあたり、企画・要件定義・設計・開発という工程を意識して進めています。\n企画段階では、リーンキャンバスを活用して、これまで漠然と考えていたアプリの構想や解決したい課題を整理しました。その内容をもとに要件定義書の作成に取り組みましたが、必要な機能や仕様を具体化することの難しさを実感しました。そこで、開発範囲を段階的に分け、まずはフェーズ1としてフロントエンド部分の実装を目標に設定し、実現に必要な要件を洗い出しました。設計段階では、基本設計として画面遷移図を作成し、詳細設計としてデザインカンプや画面仕様書を作成しました。\n現在はデザインカンプを中間成果物として、Reactの学習を進めています。学習した内容を活かし、2026年12月頃から実装に取り組む予定です。",
+      "workAppealImg": ""
+    },{
+      "workAppealHeading": "参考資料",
+      "workAppealText": "【要件定義書】\nhttps://docs.google.com/document/d/1FyOCpu5NBjTCLGhGM5X-1k0UqOYtrMov/edit\n【画面仕様書】\nhttps://docs.google.com/spreadsheets/d/1a1KrAcz3sITOy8_gZF4gRuVGryJqCNQo8y9H4-5xXuk/edit?gid=0#gid=0",
       "workAppealImg": ""
     }
+    
   ],
   "workDesignSection": [
     {
-      "workDesignHeading": "温かみと使いやすさを意識したデザイン",
-      "workDesignText": "オレンジと茶色を使った温かみのある世界観を設定しました。モバイルでの使用を想定し、読みやすさやボタンの押しやすさ、余白のルールを意識しています。",
-      "workDesignImg": ""
+      "workDesignHeading": "テーマカラーの選定",
+      "workDesignText": "レシピ系アプリの競合調査では、オレンジや黄色などの暖色系を基調としたデザインが多く見られました。当初は私もオレンジをイメージしていましたが、他のアプリとの差別化を図るため、改めてコンセプトを深掘りしました。\nこのアプリならではの特徴である「家族間での共有」に着目し、家庭らしさを感じられるデザインを目指しました。木製のテーブルを囲む食卓に、白熱灯のような温かみのあるオレンジ色の光が灯る情景をイメージし、アクセントカラーには茶色を採用しました。また、ヘッダーには屋根をモチーフにしたデザインを取り入れ、「うち（家庭）のレシピ」というアプリの世界観を表現しています。",
+      "workDesignImg": "../img/works/recipe-app/style-guidline.png"
     }
   ],
   "workSkillSection": [
     {
-      "workSkillHeading": "Figma・React",
-      "workSkillText": "Figmaでデザインカンプを作成し、Reactでの実装に取り組んでいます。"
+      "workSkillHeading": "Figma",
+      "workSkillText": "利用シーンを考慮し、モバイルファーストの方針でスマートフォン版のデザインカンプから制作しました。Figmaのプロトタイプ機能を活用し、画面遷移時の表示や実際のスマートフォンでの操作感を確認しながら、画面設計やデザインの調整を行いました。\n【SP版プロトタイプ】\nhttps://www.figma.com/proto/RGzHN2k6q5UGd7QUgAaKqj/%E3%81%86%E3%81%A1%E3%81%AE%E3%83%AC%E3%82%B7%E3%83%94?node-id=398-12002&viewport=-4674%2C2257%2C0.24&t=7ssYs87PSDnUfiQj-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=398%3A12363&show-proto-sidebar=1&page-id=398%3A11402"
+    },
+    {
+      "workSkillHeading": "React",
+      "workSkillText": "将来的には、UI/UXの視点を持ち、ユーザーの課題解決につながる開発ができるフロントエンドエンジニアを目指しています。そのため、現在のWebアプリケーション開発で広く利用されているJavaScriptライブラリのReactに早い段階から触れたいと考え、学習を進めています。"
     }
   ],
   "workPcImg": "",
