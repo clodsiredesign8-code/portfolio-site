@@ -204,7 +204,7 @@ article {
   }
 
   #work-title {
-    font-size: 24px;
+    font-size: 28px;
   }
 
   #work-one-phrase {
@@ -215,22 +215,42 @@ article {
     font-size: 12px;
   }
 
-  /* =======サムネイル・作品概要セクションと説明セクション======= */
-  #work-overview-section,
-  .work-description-set {
+  /* =======サムネイル・作品概要セクション======= */
+  #work-overview-section{
     display: block;
+  }
+
+  .work-overview-section-media {
+    margin-bottom: 20px;
   }
 
   #work-overview-section,
   .work-description-item {
     margin-bottom: 54px;
   }
+  
   /* 作品概要 */
   #work-summary {
     padding: 18px;
   }
 
+  /* ==========説明セクション========= */
+
   .work-description-item > h2 {
-    font-size: 18px;
+    font-size: 24px;
   }
+
+  .work-description-set {
+    display: block;
+  }
+
+  .work-description-content {
+    width: 100%;
+    margin: 0 0 12px 0;
+  }
+
+  .work-description-media {
+    width: 100%;
+  }
+
 }
