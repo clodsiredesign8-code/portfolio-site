@@ -45,4 +45,5 @@ function initHeaderColor() {
   const header = document.querySelector(".header");
   header.style.backgroundImage = "url(../img/home/main-visual-pc.png";
   header.style.backgroundSize = "cover";
+  header.style.boxShadow = "0 2px 8px rgba(0, 0, 0, 0.15)"
 };

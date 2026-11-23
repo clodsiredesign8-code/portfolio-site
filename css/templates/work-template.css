@@ -7,7 +7,7 @@
 
 /* 記事（タイトル上とworks一覧の下）の上下の余白 */
 article {
-  padding: 56px 0 96px;
+  padding: 40px 0 80px;
 }
 
 /* コンテンツ領域の幅を決めている */
