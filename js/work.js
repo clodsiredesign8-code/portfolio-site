@@ -39,3 +39,11 @@ function initFullviewTabs(){
   }); 
 // 関数を閉じる
 };
+
+// worksページのヘッダーのみ色を付ける関数を定義
+function initHeaderColor() {
+  const header = document.querySelector(".header");
+  console.log(header);
+  header.style.backgroundImage = "url(../img/home/main-visual-pc.png";
+  header.style.backgroundSize = "cover";
+};

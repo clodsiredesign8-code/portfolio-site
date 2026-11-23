@@ -181,11 +181,15 @@ async function init() {
 
   // 4-3.work.jsで定義したinitFullviewTabs()関数を実行
   initFullviewTabs();
+  initHeaderColor();
 
   // ================5.個別のJSファイルの読み込み===============
   if (workName === "recipe-app") {
     initRecipeApp();
+  } else if (workName === "house-maker-site") {
+    initHouseMakerSite()
   }
+
 };
 
 init();

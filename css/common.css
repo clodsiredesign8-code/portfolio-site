@@ -21,7 +21,20 @@ img { max-width: 100%; height: auto; vertical-align: bottom; border-style: none;
 .lead { margin-bottom: 30px; font-size: 16px; line-height: 1.8; }
 
 /* Shared header */
-.header { position: fixed; top: 0; z-index: 1; width: 100%; background-color: transparent; box-shadow: none; }
+.header { 
+  position: fixed; 
+  top: 0; z-index: 1; 
+  width: 100%; 
+  background-color: transparent; 
+  box-shadow: none; 
+}
+
+.header.is-scrolled {
+  background-image: url("../img/home/main-visual-pc.png");
+  background-size: cover;
+}
+
+
 .header .container { display: flex; align-items: center; justify-content: space-between; padding: 20px 40px; }
 .header-logo { margin-right: 20px; font-size: 24px; font-weight: bold; line-height: 1.2; letter-spacing: .05em; }
 .header-logo a, .gnav-item a { color: #395f72; }
