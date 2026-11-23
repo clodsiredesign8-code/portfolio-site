@@ -12,7 +12,7 @@ $(function () {
   });
 
   //ページトップに戻るやつ
-  $("#js-page-top").on("click", function () {
+  $(document).on("click", "#js-page-top", function () {
     $("body,html").animate({ scrollTop: 0, }, 300);
     return false;
   });

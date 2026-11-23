@@ -6,7 +6,7 @@ function initHomeHeaderColor() {
 
   // 1.MVを基準が見えなくなったらis-scrolledクラスを追加する関数を定義
   function changeHeaderColor() {
-    // スクロールして、MVの下端がヘッダーの高さを通過したら
+    // スクロールして、MVの下端が画面から見えなくなったら
     if (mv.getBoundingClientRect().bottom <= 0) {
       header.classList.add("is-scrolled");
     } else {
